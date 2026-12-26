@@ -1,0 +1,60 @@
+# 本地配置与密钥：只允许提交占位示例
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+secrets/
+
+# 私有学习与设计笔记（仅保存在本地）
+/知学AI笔记/
+/private/
+/个人资料/
+
+# 本地上传原件、运行数据与日志
+/uploads/
+/storage/
+/data/
+/logs/
+*.log
+*.tmp
+*.bak
+
+# 依赖与构建产物
+node_modules/
+dist/
+target/
+build/
+coverage/
+.vite/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# 可选本地脚本环境
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# IDE、编辑器与操作系统文件
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+.classpath
+.project
+.settings/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地进程信息
+*.pid
